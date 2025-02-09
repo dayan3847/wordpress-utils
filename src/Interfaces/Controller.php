@@ -4,7 +4,7 @@
  * @author Dayan Bravo <dayan3847@gmail.com>
  */
 
-namespace Dayan3847\WordpressUtils\Interfaces;
+namespace Dayan3847\WordPress\Utils\Interfaces;
 
 interface Controller {
 

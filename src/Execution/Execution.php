@@ -6,7 +6,7 @@
 
 declare(strict_types=1);
 
-namespace Dayan3847\WordpressUtils\Execution;
+namespace Dayan3847\WordPress\Utils\Execution;
 
 abstract class Execution {
 	

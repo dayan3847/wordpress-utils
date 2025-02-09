@@ -7,10 +7,10 @@
 
 declare(strict_types=1);
 
-namespace Dayan3847\WordpressUtils\Exceptions;
+namespace Dayan3847\WordPress\Utils\Exceptions;
 
 use Exception;
-use Dayan3847\WordpressUtils\Execution\Execution;
+use Dayan3847\WordPress\Utils\Execution\Execution;
 
 class ExceptionResponse extends Exception {
 	

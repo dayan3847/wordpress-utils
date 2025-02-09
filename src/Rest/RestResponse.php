@@ -6,9 +6,9 @@
 
 declare(strict_types=1);
 
-namespace Dayan3847\WordpressUtils\Rest;
+namespace Dayan3847\WordPress\Utils\Rest;
 
-use Dayan3847\WordpressUtils\Execution\Execution;
+use Dayan3847\WordPress\Utils\Execution\Execution;
 use WP_REST_Request;
 use WP_REST_Response;
 

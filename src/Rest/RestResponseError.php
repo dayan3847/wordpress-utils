@@ -6,7 +6,7 @@
 
 declare(strict_types=1);
 
-namespace Dayan3847\WordpressUtils\Rest;
+namespace Dayan3847\WordPress\Utils\Rest;
 
 use WP_REST_Request;
 

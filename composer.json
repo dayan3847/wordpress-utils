@@ -4,7 +4,7 @@
     "type": "library",
     "autoload": {
         "psr-4": {
-            "Dayan3847\\WordpressUtils\\": "src/"
+            "Dayan3847\\WordPress\\Utils\\": "src/"
         }
     },
     "authors": [
