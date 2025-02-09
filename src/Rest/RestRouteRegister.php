@@ -28,7 +28,7 @@ abstract class RestRouteRegister {
 			'methods'  => $methods,
 			'callback' => static function (WP_REST_Request $request) use ($callback): WP_REST_Response {
 				$st = time();
-				if (!is_callable($callback)) return new RestResponseError(start_time: $st, request: $request, status: 500, message: __('Internal Server Error', 'yomiclick'));
+				if (!is_callable($callback)) return new RestResponseError(start_time: $st, request: $request, status: 500, message: __('Internal Server Error', 'dayan3847'));
 				try {
 					$headers = [];
 					$message = '';
@@ -36,7 +36,7 @@ abstract class RestRouteRegister {
 					$data = call_user_func_array($callback, ['request' => $request, 'headers' => &$headers, 'message' => &$message]);
 
 
-					if (!is_array($data)) return new RestResponseError(start_time: $st, request: $request, status: 500, message: __('Internal Server Error', 'yomiclick'));
+					if (!is_array($data)) return new RestResponseError(start_time: $st, request: $request, status: 500, message: __('Internal Server Error', 'dayan3847'));
 
 					return new RestResponse(
 						         $data,
@@ -46,7 +46,7 @@ abstract class RestRouteRegister {
 						message: $message
 					);
 				} catch (Exception $e) {
-					$msg = $e instanceof ExceptionResponse ? $e->getMessage() : __('Internal Server Error', 'yomiclick');
+					$msg = $e instanceof ExceptionResponse ? $e->getMessage() : __('Internal Server Error', 'dayan3847');
 
 					return new RestResponseError(
 						start_time: $st,

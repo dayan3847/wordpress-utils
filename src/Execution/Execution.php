@@ -41,7 +41,7 @@ abstract class Execution {
 	* @return string UUID.
 	* @see   wp_generate_uuid4() https://developer.wordpress.org/reference/functions/wp_generate_uuid4/
 	*/
-	public static function generateUuid4(string $prefix = 'yomiclick_exe_'): string {
+	public static function generateUuid4(string $prefix = 'dayan3847_exe_'): string {
 		$uuid4 = sprintf(
 			'%04x%04x_%04x_%04x_%04x_%04x%04x%04x',
 			mt_rand(0, 0xffff),

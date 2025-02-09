@@ -40,7 +40,7 @@ class RestResponseError extends RestResponse {
 			$status,
 			$headers,
 			$success,
-			'' !== $message ? $message : __('Error', 'yomiclick'),
+			'' !== $message ? $message : __('Error', 'dayan3847'),
 		);
 	}
 }
