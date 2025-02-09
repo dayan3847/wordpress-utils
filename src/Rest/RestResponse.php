@@ -37,7 +37,7 @@ class RestResponse extends WP_REST_Response {
 		$response_data = ['success' => $success];
 		if (!empty($data)) $response_data['data'] = $data;
 		$response_data['message'] = '' !== $message ? $message : __('Success', 'dayan3847');
-		if (boolval(current_user_can('dayan3847_cap_see_technical'))) {
+		if (boolval(current_user_can('administrator')) || boolval(current_user_can('dayan3847_cap_see_technical'))) {
 			$technical  = ['exe' => Execution::get_id()];
 			$extra_data = Execution::get_extra_data();
 			if (!empty($extra_data)) $technical['extra_data'] = $extra_data;

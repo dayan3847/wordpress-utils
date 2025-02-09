@@ -64,6 +64,7 @@ abstract class RestRouteRegister {
 		} elseif (is_string($permission_callback)) {
 			$args['permission_callback'] = match ($permission_callback) {
 				'is_super_admin'    => static fn(): bool => boolval(is_super_admin()),
+				'is_admin'    		=> static fn(): bool => boolval(current_user_can('administrator')),
 				'is_user_logged_in' => static fn(): bool => boolval(is_user_logged_in()),
 				default             => static fn(): bool => boolval(current_user_can($permission_callback)),
 			};
