@@ -57,9 +57,7 @@ abstract class RestRouteRegister {
 			},
 		];
 
-		if (is_callable($permission_callback)) {
-			$args['permission_callback'] = $permission_callback;
-		} elseif (empty($permission_callback)) {
+		if (empty($permission_callback)) {
 			$args['permission_callback'] = '__return_true';
 		} elseif (is_string($permission_callback)) {
 			$args['permission_callback'] = match ($permission_callback) {
@@ -68,6 +66,8 @@ abstract class RestRouteRegister {
 				'is_user_logged_in' => static fn(): bool => boolval(is_user_logged_in()),
 				default             => static fn(): bool => boolval(current_user_can($permission_callback)),
 			};
+		} elseif (is_callable($permission_callback)) {
+			$args['permission_callback'] = $permission_callback;
 		} else {
 			$args['permission_callback'] = '__return_false';
 		}
