@@ -32,9 +32,8 @@ abstract class RestRouteRegister {
 				try {
 					$headers = [];
 					$message = '';
-					// $data    = call_user_func($callback, $request, $headers, $message); // phpcs:ignore
-					$data = call_user_func_array($callback, ['request' => $request, 'headers' => &$headers, 'message' => &$message]);
-
+					$data    = call_user_func($callback, $request, $headers, $message);
+					// $data = call_user_func_array($callback, ['request' => $request, 'headers' => &$headers, 'message' => &$message]); // phpcs:ignore
 
 					if (!is_array($data)) return new RestResponseError(start_time: $st, request: $request, status: 500, message: __('Internal Server Error', 'dayan3847'));
 
