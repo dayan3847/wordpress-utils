@@ -38,7 +38,7 @@ abstract class RestRouteRegister {
 						$headers = [];
 						$message = '';
 						// $data    = call_user_func($callback, $request, $headers, $message);
-						$data    = call_user_func($callback, [$request, &$headers, &$message]);
+						$data    = call_user_func_array($callback, [$request, &$headers, &$message]);
 						// $data = call_user_func_array($callback, ['request' => $request, 'headers' => &$headers, 'message' => &$message]); // phpcs:ignore
 						
 						if (!is_array($data)) {
