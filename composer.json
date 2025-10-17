@@ -1,17 +1,20 @@
 {
-    "name": "dayan3847/wordpress-utils",
-    "description": "Utilities for Wordpress",
-    "type": "library",
-    "autoload": {
-        "psr-4": {
-            "Dayan3847\\WordPress\\Utils\\": "src/"
-        }
-    },
-    "authors": [
-        {
-            "name": "Dayan Bravo",
-            "email": "dayan3847@gmail.com"
-        }
-    ],
-    "require": {}
+	"name":        "dayan3847/wordpress-utils",
+	"description": "Utilities for Wordpress",
+	"type":        "library",
+	"autoload":    {
+		"psr-4": {
+			"Dayan3847\\WordPress\\Utils\\": "src/"
+		}
+	},
+	"authors":     [
+		{
+			"name":  "Dayan Bravo",
+			"email": "dayan3847@gmail.com"
+		}
+	],
+	"require":     {
+		"php":           ">=8.2",
+		"php-di/php-di": "^7.0"
+	}
 }
